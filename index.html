@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Valentine’s Day ❤️</title>
+  <link rel="stylesheet" href="style.css"/>
+  <meta name="theme-color" content="#ff4d6d" />
+</head>
+<body>
+  <div class="bg-hearts" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <header class="hero">
+      <p class="badge" id="secretBadge">💌 A tiny website made for Opal</p>
+      <h1>Happy Valentine’s Day, <span id="herName">Opal</span> ❤️</h1>
+
+      <p class="subtitle" id="subtitle">
+        Not a big speech — just a small, sweet note to say I’m really enjoying this.
+      </p>
+
+      <div class="cta-row">
+        <button class="btn primary" id="openLetter">Open your note 💖</button>
+        <a class="btn" id="spotifyBtn" href="#" target="_blank" rel="noreferrer">Play our vibe 🎶</a>
+        <button class="btn" id="surprise">Tap for a surprise ✨</button>
+      </div>
+    </header>
+
+    <!-- Our Journey (compact + swipeable timeline) -->
+    <section class="journey">
+      <div class="journey-head">
+        <div class="journey-title">
+          <h2>🗺️ Our Journey</h2>
+          <p class="muted">
+            Time since we first started talking:
+            <span class="since" id="sinceTimer">—</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-wrap" aria-label="Our Journey timeline">
+        <div class="timeline-line" aria-hidden="true"></div>
+
+        <div class="timeline-scroller" id="timelineScroller">
+          <article class="memory">
+            <div class="memory-date">22/06/2025</div>
+            <div class="memory-venue">Roadies Koffee Houz, Kharghar</div>
+            <div class="memory-tag">Meetup #1</div>
+          </article>
+
+          <article class="memory">
+            <div class="memory-date">09/07/2025</div>
+            <div class="memory-venue">KOA, Vashi</div>
+            <div class="memory-tag">Meetup #2</div>
+          </article>
+
+          <article class="memory">
+            <div class="memory-date">22/11/2025</div>
+            <div class="memory-venue">Kolad</div>
+            <div class="memory-tag">Meetup #3</div>
+          </article>
+
+          <article class="memory">
+            <div class="memory-date">02/12/2025</div>
+            <div class="memory-venue">Home, Kamothe</div>
+            <div class="memory-tag">Meetup #4</div>
+          </article>
+
+          <article class="memory">
+            <div class="memory-date">13/12/2025</div>
+            <div class="memory-venue">Marine Drive</div>
+            <div class="memory-tag">Meetup #5</div>
+          </article>
+
+          <article class="memory">
+            <div class="memory-date">22/12/2025</div>
+            <div class="memory-venue">Movie Date at Nexus Mall</div>
+            <div class="memory-tag">Meetup #6</div>
+          </article>
+
+          <article class="memory">
+            <div class="memory-date">24/12/2025</div>
+            <div class="memory-venue">Christmas Eve, Bandra</div>
+            <div class="memory-tag">Meetup #7</div>
+          </article>
+
+          <article class="memory">
+            <div class="memory-date">18/01/2026</div>
+            <div class="memory-venue">Xperia Mall, Dombivli</div>
+            <div class="memory-tag">Meetup #8</div>
+          </article>
+        </div>
+
+        <div class="swipe-hint muted">Tip: swipe/scroll the timeline →</div>
+      </div>
+    </section>
+
+    <!-- Main content -->
+    <section class="cards">
+      <!-- Our Words / Slang (chat-style) -->
+      <article class="card">
+        <div class="card-head">
+          <h2>🗣️ Our Words / Slang</h2>
+          <p class="muted">A mini dictionary of us 😄</p>
+        </div>
+
+        <div class="bubbles">
+          <div class="bubble left">“The Heart wants what it wants”</div>
+          <div class="bubble right">“Crisp part of the Masala Dosa”</div>
+          <div class="bubble left">“5’2” Baddie Gundi”</div>
+          <div class="bubble right">“Chopping main kar duga”</div>
+          <div class="bubble left">“7 AM Girl and 3 AM Guy”</div>
+          <div class="bubble right">“Copy Paste”</div>
+          <div class="bubble left">“Daal Khichdi”</div>
+          <div class="bubble right">“Don’t be shy around me”</div>
+          <div class="bubble left">“Yapping”</div>
+          <div class="bubble right">“Stupid Talks”</div>
+          <div class="bubble left">“12 Kids”</div>
+          <div class="bubble right">“Dream Subscription”</div>
+          <div class="bubble left">“Nimbu Soda”</div>
+        </div>
+      </article>
+
+      <!-- Tiny compliment generator -->
+      <article class="card">
+        <div class="card-head">
+          <h2>🧠 Tiny Compliment Generator</h2>
+          <p class="muted">Press for a small confidence boost.</p>
+        </div>
+
+        <button class="btn primary full" id="loveButton">Give me one 💬</button>
+        <p class="toast" id="toast" role="status" aria-live="polite"></p>
+      </article>
+    </section>
+
+    <!-- Question -->
+    <section class="final">
+      <h2>One question…</h2>
+      <p class="muted" id="questionText">Will you be my Valentine?</p>
+      <div class="cta-row">
+        <button class="btn primary" id="yesBtn">Yes 🙂</button>
+        <button class="btn danger" id="noBtn">Not yet 🙃</button>
+      </div>
+      <p class="result" id="result"></p>
+    </section>
+
+    <!-- End Credits (creative + animated) -->
+    <section class="credits">
+      <div class="credits-head">
+        <h2>🎬 End Credits</h2>
+        <span class="film-badge" aria-hidden="true">ROLLING</span>
+      </div>
+
+      <div class="credits-strip" id="creditsStrip">
+        <div class="credits-inner">
+          <div class="credit"><span class="k">Directed by</span><span class="v">Sid</span></div>
+          <div class="credit"><span class="k">Starring</span><span class="v">Opal</span></div>
+          <div class="credit"><span class="k">Genre</span><span class="v">Soft Launch Romance</span></div>
+          <div class="credit"><span class="k">Status</span><span class="v">Ongoing 😌</span></div>
+
+          <!-- Duplicate to make the roll feel continuous -->
+          <div class="credit"><span class="k">Directed by</span><span class="v">Sid</span></div>
+          <div class="credit"><span class="k">Starring</span><span class="v">Opal</span></div>
+          <div class="credit"><span class="k">Genre</span><span class="v">Soft Launch Romance</span></div>
+          <div class="credit"><span class="k">Status</span><span class="v">Ongoing 😌</span></div>
+        </div>
+      </div>
+
+      <p class="muted credits-note">Tip: tap/hover to pause the credits 😄</p>
+    </section>
+
+    <footer class="footer">
+      <p>Made by <span id="yourName">Sid</span> 🍓</p>
+    </footer>
+  </main>
+
+  <!-- Note Modal -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+      <button class="x" id="closeModal" aria-label="Close note">✕</button>
+      <h2 id="letterTitle">A little note 💌</h2>
+      <p id="letterBody"></p>
+    </div>
+  </div>
+
+  <!-- Easter Egg: Secret Rating Popup -->
+  <div class="modal" id="ratingModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="ratingTitle">
+      <button class="x" id="closeRating" aria-label="Close rating popup">✕</button>
+      <h2 id="ratingTitle">Secret unlocked 🔓</h2>
+      <p class="muted" style="margin-top:-4px;">Time for your official Valentine review.</p>
+      <p id="ratingPrompt" style="margin-top:10px;">
+        How is <b>Sid</b> doing in the Valentine department so far?<br/>
+        And does he deserve a special Valentine’s gift from you? 👀✨
+      </p>
+
+      <div class="rating-grid" id="ratingGrid"></div>
+
+      <div class="claim-wrap" id="claimWrap" style="display:none;">
+        <button class="btn primary full" id="claimBtn">Claim Your Reward: One Free Hug Coupon</button>
+        <p class="muted" id="claimText" style="margin-top:10px;"></p>
+      </div>
+
+      <p class="result" id="ratingResult" style="text-align:left;"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
